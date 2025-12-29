@@ -29,6 +29,6 @@ Hello there! 👋 I'm **Suryansh Saxena**, an Electrical Engineering student at 
 ---
 ## 📫 Connect With Me
 
-[![Twitter](https://img.shields.io/badge/Twitter-%231DA1F2.svg?style=for-the-badge&logo=Twitter&logoColor=white)](https://x.com/The_Aethereal_)
+[![X](https://img.shields.io/badge/X-%23000000.svg?style=for-the-badge&logo=X&logoColor=white)](https://x.com/The_Aethereal_)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:suryansh_s@ee.iitr.ac.in)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:suryanshctf05@gmail.com)
