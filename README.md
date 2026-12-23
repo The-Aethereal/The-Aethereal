@@ -15,9 +15,6 @@ Vector search that also filters on metadata. A planner picks the search strategy
 **[CodeDuel](https://github.com/The-Aethereal/CodeDuel)** · TypeScript, PostgreSQL, Redis, Docker<br>
 Two players race to solve the same problem. Submissions go through a queue to a worker that runs them in Docker containers with no network access, and results stream back test by test.
 
-**[Low-latency audio over a lossy network](https://github.com/The-Aethereal/plivo-systems-24115151)** · C<br>
-A UDP sender and receiver that rebuild lost packets instead of asking for them again. In testing, under 1% of frames missed their 50–100 ms deadline, for 1.55× the bandwidth.
-
 **[rust-shell](https://github.com/The-Aethereal/rust-shell)** · Rust<br>
 A Unix shell with pipelines built directly on `fork`, `exec`, `pipe` and `dup2`.
 
