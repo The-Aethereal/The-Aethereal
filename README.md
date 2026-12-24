@@ -13,7 +13,7 @@ I'm an Electrical Engineering student at IIT Roorkee, graduating in 2028. I buil
 Vector search that also filters on metadata. A planner picks the search strategy for each query, and ran at 75–98% of the best strategy's speed in every SIFT1M test. No acknowledged write was lost across 500+ `kill -9` crash tests. Team project for ACM VectorForge.
 
 **[CodeDuel](https://github.com/The-Aethereal/CodeDuel)** · TypeScript, PostgreSQL, Redis, Docker<br>
-Two players race to solve the same problem, and the first accepted solution wins. Every program runs in its own container with no network access, and results stream to both players test by test. It has ranked matchmaking, seven languages, a replay of how both players wrote their code, and 301 original problems. [Latest release](https://github.com/The-Aethereal/CodeDuel/releases/latest)
+Two players race to solve the same problem, and the first accepted solution wins. Every program runs in its own container with no network access, and results stream to both players test by test. It has ranked matchmaking, seven languages, a replay of how both players wrote their code, and 301 original problems. [Live site](https://13-207-73-242.sslip.io) (up during demos) · [Latest release](https://github.com/The-Aethereal/CodeDuel/releases/latest)
 
 <a href="https://github.com/The-Aethereal/CodeDuel">
   <picture>
