@@ -22,6 +22,16 @@ Two players race to solve the same problem, and the first accepted solution wins
   </picture>
 </a>
 
+**[Meridian](https://github.com/Charon-68/geography-auction)** · TypeScript, React, Express, Firebase<br>
+A multiplayer auction game by [Charon-68](https://github.com/Charon-68), with 778 cities and 197 countries whose scores stay hidden until everything is sold. I contributed computer players, offline play and matches that survive a refresh, cut the first load's JavaScript by 45%, and fixed a map that pinned Paris in Spain and 14 other countries outside their borders. [Play it](https://meridian-auction.onrender.com) · [My pull requests](https://github.com/Charon-68/geography-auction/pulls?q=is%3Apr+author%3AThe-Aethereal)
+
+<a href="https://github.com/Charon-68/geography-auction">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/meridian-dark.svg">
+    <img src="assets/meridian-light.svg" alt="A Meridian auction between three computer players: Max and Sam spend big on France and Saudi Arabia, then Mia buys Angola, Kenya and Germany for far less and wins by 1.2 points once the hidden scores are revealed." width="100%">
+  </picture>
+</a>
+
 **[rust-shell](https://github.com/The-Aethereal/rust-shell)** · Rust<br>
 A Unix shell with pipelines built directly on `fork`, `exec`, `pipe` and `dup2`.
 
@@ -38,4 +48,4 @@ Merkle roots, inclusion proofs and verification with Keccak-256.
 
 [LinkedIn](https://www.linkedin.com/in/suryansh-saxena-87226a457/) · [suryansh_s@ee.iitr.ac.in](mailto:suryansh_s@ee.iitr.ac.in) · [X](https://x.com/The_Aethereal_)
 
-<sub>The header shows a real greedy nearest-neighbour search, the idea behind the graph index in filtered-vector-db. The duel replays a scripted match with the verdicts and timing CodeDuel's judge gave it.</sub>
+<sub>The header shows a real greedy nearest-neighbour search, the idea behind the graph index in filtered-vector-db. The duel replays a scripted match with the verdicts and timing CodeDuel's judge gave it. The auction is a real match between Meridian's three computer players, run by the game's own code.</sub>
