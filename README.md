@@ -9,6 +9,16 @@ I'm an Electrical Engineering student at IIT Roorkee, graduating in 2028. I buil
 
 ## Projects
 
+**[PokerWise](https://github.com/The-Aethereal/PokerWise)** · TypeScript, React, Cloudflare Workers, Durable Objects, D1<br>
+Poker night for my campus group, where everyone can check the deal. The server seals two shuffled decks, every phone adds a secret number to pick the cards, and each browser proves every card it sees against a Merkle root. Results go into a hash-chained ledger that no one can quietly change, admins included. It plays online, with a laptop as the table or with real cards, in 11 languages, and 10,000 random hands per test run show that no chip ever appears or vanishes.
+
+<a href="https://github.com/The-Aethereal/PokerWise">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/deal-dark.svg">
+    <img src="assets/deal-light.svg" alt="A PokerWise hand: two decks are sealed, three phones each add a secret number, the numbers pick deck B, deck A is opened to show 52 different cards, and ada's full house beats mia's flush." width="100%">
+  </picture>
+</a>
+
 **[filtered-vector-db](https://github.com/The-Aethereal/filtered-vector-db)** · C++20<br>
 Vector search that also filters on metadata. A planner picks the search strategy for each query, and ran at 75–98% of the best strategy's speed in every SIFT1M test. No acknowledged write was lost across 500+ `kill -9` crash tests. Team project for ACM VectorForge.
 
@@ -48,4 +58,4 @@ Merkle roots, inclusion proofs and verification with Keccak-256.
 
 [LinkedIn](https://www.linkedin.com/in/suryansh-saxena-87226a457/) · [suryansh_s@ee.iitr.ac.in](mailto:suryansh_s@ee.iitr.ac.in) · [X](https://x.com/The_Aethereal_)
 
-<sub>The header shows a real greedy nearest-neighbour search, the idea behind the graph index in filtered-vector-db. The duel replays a scripted match with the verdicts and timing CodeDuel's judge gave it. The auction is a real match between Meridian's three computer players, run by the game's own code.</sub>
+<sub>The header shows a real greedy nearest-neighbour search, the idea behind the graph index in filtered-vector-db. The poker hand is a real deal by PokerWise's own code, proved by its own checker and picked for a good showdown. The duel replays a scripted match with the verdicts and timing CodeDuel's judge gave it. The auction is a real match between Meridian's three computer players, run by the game's own code.</sub>
