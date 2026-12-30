@@ -10,7 +10,7 @@ I'm an Electrical Engineering student at IIT Roorkee, graduating in 2028. I buil
 ## Projects
 
 **[PokerWise](https://github.com/The-Aethereal/PokerWise)** · TypeScript, React, Cloudflare Workers, Durable Objects, D1<br>
-Poker night for my campus group, where everyone can check the deal. The server seals two shuffled decks, every phone adds a secret number to pick the cards, and each browser proves every card it sees against a Merkle root. Results go into a hash-chained ledger that no one can quietly change, admins included. It plays online, with a laptop as the table or with real cards, in 11 languages, and 10,000 random hands per test run show that no chip ever appears or vanishes.
+Poker night for my campus group, where everyone can check the deal. The server seals two shuffled decks, every phone adds a secret number to pick the cards, and each browser proves every card it sees against a Merkle root. Results go into a hash-chained ledger that no one can quietly change, admins included. It plays online, with a laptop as the table or with real cards, in 11 languages, and 10,000 random hands per test run show that no chip ever appears or vanishes. [Live site](https://pokerwise.suryanshsaxena05.workers.dev) (sign-in for IITR students) · [How the deal stays fair](https://pokerwise.suryanshsaxena05.workers.dev/fair)
 
 <a href="https://github.com/The-Aethereal/PokerWise">
   <picture>
