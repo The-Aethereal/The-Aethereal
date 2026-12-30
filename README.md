@@ -42,8 +42,8 @@ A multiplayer auction game by [Charon-68](https://github.com/Charon-68), with 77
   </picture>
 </a>
 
-**[rust-shell](https://github.com/The-Aethereal/rust-shell)** · Rust<br>
-A Unix shell with pipelines built directly on `fork`, `exec`, `pipe` and `dup2`.
+**[pitot](https://github.com/The-Aethereal/rust-shell)** · Rust<br>
+A Unix shell with a flight recorder for pipelines. After any pipeline, `flight` shows how much data each stage passed on and which one was the bottleneck, and `resume` continues from a recorded stage without rerunning the slow part. It has full job control, and 334 test scripts give the same output, exit status and files as dash. CI runs on Linux and macOS. [How it works](https://github.com/The-Aethereal/rust-shell#how-it-works)
 
 **[merkle-tree-rust](https://github.com/The-Aethereal/merkle-tree-rust)** · Rust<br>
 Merkle roots, inclusion proofs and verification with Keccak-256.
